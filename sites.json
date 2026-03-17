@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Python Homepage",
+    "url": "https://www.python.org/",
+    "selector": "body",
+    "enabled": true,
+    "check_interval_seconds": 300
+  }
+]

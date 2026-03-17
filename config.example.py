@@ -1,0 +1,16 @@
+OPENAI_API_KEY = ""
+OPENAI_MODEL = "gpt-5-mini"
+
+TELEGRAM_BOT_TOKEN = ""
+TELEGRAM_CHAT_ID = ""
+
+DEFAULT_CHECK_INTERVAL_SECONDS = 300
+REQUEST_TIMEOUT_SECONDS = 20
+ENABLE_AI_SUMMARY = False
+MAX_DIFF_CHARS = 5000
+
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/132.0.0.0 Safari/537.36"
+)
